@@ -1,0 +1,32 @@
+{
+  "name": "ultimatemusic",
+  "version": "1.0.0",
+  "description": "ultimatemusic.ae — React (Vite) site, prerendered to static HTML",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dubaimassagetreat-spa/ultimatemusic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dubaimassagetreat-spa/ultimatemusic/issues"
+  },
+  "homepage": "https://github.com/dubaimassagetreat-spa/ultimatemusic#readme",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/rethink-sans": "^5.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-helmet-async": "^2.0.5",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21"
+  },
+  "private": true,
+  "type": "module"
+}
